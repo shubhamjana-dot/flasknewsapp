@@ -1,5 +1,5 @@
 from flask import Flask, render_template
-import requests
+import requests # type: ignore
 import os
 from dotenv import load_dotenv
 
